@@ -19,7 +19,15 @@ This **public repository is a sanitised portfolio**, not the production applicat
 - **Metallic silver / white:** typography and shield identity
 - **Design goal:** readable, professional desktop and Samsung mobile SOC experience
 
-The visual redesign is **in progress**, including navigation, mobile layouts and consistency across dashboards. Verified, sanitised screenshots will be added after visual sign-off.
+The visual redesign is **in progress**, including navigation, mobile layouts and consistency across dashboards. The following are illustrative design previews based on the current SR17 direction, **not live screenshots**. Actual screenshots will be added only after visual sign-off and privacy review.
+
+## Dashboard previews
+
+![SR17 incident dashboard illustrative preview](docs/images/sr17-incident-preview.svg)
+
+![SR17 system health illustrative preview](docs/images/sr17-health-preview.svg)
+
+These graphics demonstrate the intended teal/graphite appearance. The example figures are not live monitoring readings.
 
 ## Capability status
 
