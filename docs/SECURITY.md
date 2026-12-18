@@ -1,42 +1,30 @@
-# Sentinel - Security Design
+# SR17 Sentinel — Security and Privacy
 
-## Security objectives
+## Objectives
 
-- Protect access to monitoring information.
-- Restrict administrative actions.
-- Reduce unnecessary exposure of services.
-- Preserve security event and investigation history.
-- Maintain recoverable development checkpoints.
+Protect access to private monitoring information, preserve event integrity, maintain recoverable checkpoints and avoid unsafe automated actions.
 
-## Implemented controls
+## Controls and design principles
 
-| Control | Purpose |
-|---|---|
-| Authentication | Restrict protected application access |
-| Session expiry | Reduce unattended session exposure |
-| CSRF protection | Protect supported administrative actions |
-| Private connectivity | Restrict remote network access |
-| Local processing | Reduce unnecessary external data transfer |
-| Encrypted archives | Protect recovery packages |
-| Integrity checks | Detect backup corruption or unexpected changes |
-
-## Operational restrictions
-
-Automatic network containment is disabled.
-
-Cloud AI analysis is disabled.
-
-The platform is intended for authorised monitoring within a personal laboratory.
+- Authenticated endpoints and session management; access control must be validated for each release.
+- Local-first event processing and restricted private connectivity.
+- Separate V8.2 development environment and stable V7.1 production baseline.
+- Backups, checksums and rollback checkpoints before significant changes.
+- No automatic containment or cloud AI in the current isolated development environment.
+- No unauthorised network scanning, notifications or production database writes during V8.2 development.
+- Explicit labelling of simulated, historical, unavailable and live data.
 
 ## Known limitations
 
-- The system has not undergone an independent security audit.
-- Full disaster recovery has not been demonstrated end to end.
-- Session management has limitations associated with signed client cookies.
-- The Android release is a development build.
-- Network discovery does not guarantee complete device visibility.
-- Monitoring cannot guarantee detection of every security threat.
+- V8.2 has **not** completed production security sign-off.
+- Protected endpoints may return 403 until the expected authentication and authorisation flow is satisfied; bypassing protection is not a fix.
+- Monitoring coverage cannot guarantee detection of every threat or discovery of every device.
+- A historical snapshot is not a continuous live measurement.
+- A native Android production release and Pi-hole/JARVIS integration remain future work.
+- Independent audit, full recovery exercise and long-duration reliability testing remain outstanding.
 
-## Public disclosure policy
+## Public repository boundaries
 
-Production credentials, private network information, security databases, logs and recovery archives are excluded from this public showcase.
+**Do not publish:** secrets, tokens, private hostnames/IPs, MAC addresses, device inventories, incident logs, raw screenshots showing identifiers, databases, backup archives or operational configuration.
+
+This repository contains sanitised documentation only. The absence of public source is intentional and should not be interpreted as a complete open-source release.
