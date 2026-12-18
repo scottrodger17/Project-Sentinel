@@ -1,5 +1,7 @@
 # SR17 | Project Sentinel V8.2
 
+![SR17 Sentinel Digital Solutions portfolio branding](docs/images/sr17-brand-banner.svg)
+
 ![Status](https://img.shields.io/badge/Status-In%20Development-00B8A9) ![Version](https://img.shields.io/badge/Version-V8.2-00E5D4) ![Platform](https://img.shields.io/badge/Platform-Raspberry%20Pi-555555) ![Focus](https://img.shields.io/badge/Focus-Cybersecurity-111827)
 
 **A self-hosted cybersecurity monitoring and mini-SOC project built in an authorised home laboratory.**
