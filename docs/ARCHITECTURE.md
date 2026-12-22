@@ -10,27 +10,22 @@
 | Storage | Local event and investigation records | Development data includes simulations |
 | Intelligence | Event correlation, investigation and daily reports | Integration and access validation ongoing |
 | API | Authenticated, restricted application endpoints | Protected routes may return HTTP 403 without appropriate authorisation |
-| Presentation | Desktop web dashboard and responsive Samsung view | SR17 rebrand and layout testing ongoing |
+| Presentation | Desktop web dashboard and native Kotlin Android app | Samsung walkthrough passed, broader layout testing pending |
 | Private connectivity | Restricted remote dashboard access | Existing Tailscale-based homelab approach |
 | Recovery | Backups, validation and rollback | Required before production promotion |
-| Future integration | Pi-hole DNS data and JARVIS assistant | Not connected to V8.2 |
+| Additional sources | Pi-hole DNS data and JARVIS assistant | Manual DNS snapshots available. JARVIS integration remains separate |
 
 ## Conceptual flow
 
-```text
-Authorised homelab devices / Raspberry Pi
-                |
-       Monitoring and snapshots
-                |
-        Local event storage
-                |
-       Correlation and reports
-                |
-     Authenticated Flask APIs
-                |
-      Desktop + mobile web UI
-
-Future: Pi-hole DNS intelligence + JARVIS
+```mermaid
+flowchart TD
+  A[Saved inventory] --> D[Authenticated Flask APIs]
+  B[Read-only monitoring bridge] --> D
+  C[Manual DNS snapshot] --> D
+  E[Event records] --> F[Local analysis and briefings]
+  F --> D
+  D --> G[Desktop dashboard]
+  D --> H[Native Android app]
 ```
 
 ## Development isolation

@@ -1,5 +1,17 @@
 # SR17 Sentinel — Testing and Release Assurance
 
+## December 2026 development checkpoint
+
+| Check | Evidence | Scope |
+|---|---|---|
+| Android helper logic | 23 JUnit tests passed | Includes missing metrics, invalid totals, freshness and logout response handling |
+| Samsung walkthrough | Sign-in, manual lock, idle lock and background lock passed | One physical phone |
+| Session invalidation | Original test session returned signed out after logout | Separate authenticated development session |
+| Inactivity | Signed out after 35.1 seconds idle | Configured timeout 30 seconds. Exact boundary unmeasured |
+| Recovery | Source and APK checksums verified | Full restore rehearsal pending |
+
+The mobile tests and server checks were independent. Remaining work includes offline recovery, landscape layout, large text and reconciling individual device records.
+
 ## Prior development evidence
 
 Earlier checkpoints included endpoint access tests, anonymous access rejection, syntax and asset checks, incident workflow checks, database validation, mobile acceptance checks and backup/checksum verification.

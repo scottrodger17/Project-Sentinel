@@ -14,6 +14,12 @@ Sentinel is my practical learning project combining networking, Python developme
 
 This **public repository is a sanitised portfolio**, not the production application or a deployable source distribution. It intentionally excludes operational source, credentials, internal network details, databases and private monitoring records.
 
+## What I tested
+
+The dashboard showed different device totals on two screens. I traced one to saved inventory and the other to a read-only monitoring feed. I kept the sources separate, added freshness labels and tested how the app handles missing or inconsistent counts.
+
+I also checked whether a session still worked after sign-out. The server reported the original test session signed out. A second session was signed out after 35 seconds without activity. [See the test evidence and remaining checks](docs/TESTING.md).
+
 ## SR17 visual identity
 
 - **Neon teal:** `#00E5D4`
@@ -21,7 +27,7 @@ This **public repository is a sanitised portfolio**, not the production applicat
 - **Metallic silver / white:** typography and shield identity
 - **Design goal:** readable, professional desktop and Samsung mobile SOC experience
 
-The visual redesign is **in progress**, including navigation, mobile layouts and consistency across dashboards. The following are illustrative design previews based on the current SR17 direction, **not live screenshots**. Actual screenshots will be added only after visual sign-off and privacy review.
+I tested the navigation and corrected text rendering in the native Samsung app. Wider layout testing continues. The following are illustrative design previews based on the current SR17 direction, **not live screenshots**. Actual screenshots will be added only after visual sign-off and privacy review.
 
 ## Dashboard previews
 
@@ -40,9 +46,11 @@ These graphics demonstrate the intended teal/graphite appearance. The example fi
 | Security events and incident investigation | Implemented in development | Some current records are explicitly simulated |
 | System health | Development snapshots | On-demand measurements; not continuous live telemetry |
 | Local security intelligence | In development | May be unavailable when protected APIs are not authenticated |
-| Daily SOC briefing and mobile experience | In development | Data integration and release testing remain |
+| Native Android app | Tested on Samsung | Kotlin and Jetpack Compose, with manual, idle and background locking |
+| Network observations | Read-only bridge | Freshness shown separately from historical inventory |
+| Daily SOC briefing | On demand | Report dates and stale-data warnings shown. Scheduled delivery is off |
 | Live network discovery and alerts in V8.2 | Not yet enabled | Isolated-development safety restrictions remain active |
-| Pi-hole DNS intelligence | Planned | Not currently connected |
+| Pi-hole DNS intelligence | Manual snapshot | Displays request totals, blocking rate and age. Continuous DNS ingestion is off |
 | JARVIS assistant integration | Planned | Separate private project |
 | Production V8.2 release | Not released | Requires backup, regression, security and mobile sign-off |
 
@@ -50,7 +58,7 @@ These graphics demonstrate the intended teal/graphite appearance. The example fi
 
 ## Technology and skills
 
-Python, Flask, JavaScript, HTML, CSS, SQLite, Linux, Raspberry Pi, Git, PowerShell, Docker and Tailscale. Android/Kotlin and Pi-hole are part of the broader development roadmap; their inclusion here does not imply a finished native Android or DNS integration release.
+Python, Flask, JavaScript, HTML, CSS, SQLite, Linux, Raspberry Pi, Git, PowerShell, Docker and Tailscale. The Android client uses Kotlin and Jetpack Compose. Pi-hole data comes from a manually captured snapshot.
 
 ## Architecture and security
 
@@ -73,7 +81,7 @@ Built through hands-on lab configuration, troubleshooting, programming and AI-as
 
 **Scott Rodger** — HNC Cyber Security student and aspiring cybersecurity analyst / IT professional.
 
-[GitHub profile](https://github.com/scottrodger17) · [Project JARVIS](https://github.com/scottrodger17/Project-JARVIS) (private)
+[GitHub profile](https://github.com/scottrodger17)
 
 ---
 

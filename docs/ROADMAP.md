@@ -12,11 +12,11 @@
 
 ## Phase 2 — Finish Sentinel V8.2 functionality
 
-- Connect and validate genuine monitoring data.
+- Reconcile device identities across the read-only bridge and saved inventory.
 - Test protected endpoints and session lifecycle.
 - Complete SOC investigations, health reporting and daily briefing.
 - Label simulated/historical/unavailable results accurately.
-- Validate responsive mobile experience and decide native Android packaging separately.
+- Extend Samsung validation to offline recovery, landscape and large text. Native Android packaging is working.
 
 ## Phase 3 — Controlled release
 
@@ -31,7 +31,7 @@ Resume the separate private JARVIS assistant project after Sentinel's core relea
 
 ## Phase 5 — Pi-hole
 
-Deploy and validate DNS filtering separately, preserving Sentinel stability.
+Manual snapshots are available. Evaluate continuous DNS ingestion separately and validate freshness before enabling it.
 
 ## Phase 6 — Unified integration
 
