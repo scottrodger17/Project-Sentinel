@@ -1,5 +1,15 @@
 # SR17 Sentinel — Testing and Release Assurance
 
+## January 2027 development checkpoint
+
+| Check | Evidence | Scope |
+|---|---|---|
+| Shared device register | The owner confirmed matching links on the PC and Samsung phone after the Android update | One household and one handset |
+| Android 204 | 27 JVM tests passed. An emulator accepted the update over 203 and started at sign-in | Post-login emulator screens used synthetic data |
+| Dashboard 205 | Candidate and preview checks confirmed shared register continuity. The owner subsequently confirmed R2 was working | Isolated development only |
+| Refresh handling | Browser fixtures exercised separate SOC and hardware timestamps, missing results and logout | Browser-local refresh time does not establish the age of the underlying measurement |
+| Recovery | Verified software archive and private server snapshot. Simulated failures restored the dashboard file | A complete restore rehearsal remains outstanding |
+
 ## December 2026 development checkpoint
 
 | Check | Evidence | Scope |
